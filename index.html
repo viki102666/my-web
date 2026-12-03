@@ -1,0 +1,3317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>東京巨蛋 aespa 應援小旅行｜3/5–3/9 行程手帳</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --washi: #FFFCF6;
+      --paper: #FFFFFF;
+      --ink: #3E3A39;
+      --ink-soft: #6F6967;
+      --coral: #F2A497;
+      --yellow: #F6D27A;
+      --sky: #A8D3E6;
+      --green: #B9DAA5;
+
+      --border-w: 3px;
+      --border: 3px solid var(--ink);
+      --shadow: 4px 4px 0 var(--ink);
+      --shadow-sm: 3px 3px 0 var(--ink);
+      --shadow-xs: 2px 2px 0 var(--ink);
+
+      --radius-xl: 26px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --radius-pill: 999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--washi);
+      color: var(--ink);
+      font-family: 'Huninn', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 88px 0;
+      background-color: var(--washi);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    /* ========================
+       Sticky Top Navigation
+       ======================== */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--washi);
+      border-bottom: var(--border);
+    }
+
+    .top-nav-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 10px 14px 8px;
+    }
+
+    .nav-bar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      background-color: var(--yellow);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-xs);
+      font-size: 0.88rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      min-height: 36px;
+      padding: 4px 11px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-xs);
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .icon-pill-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+
+    .icon-pill-btn.active-toggle {
+      background-color: var(--sky);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 13px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .nav-link.active {
+      background-color: var(--coral);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .nav-link:active {
+      transform: scale(0.96);
+    }
+
+    /* ========================
+       Main Container & Cards
+       ======================== */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 14px 24px;
+    }
+
+    section {
+      scroll-margin-top: 112px;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      padding: 18px 16px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .section-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .bg-coral { background-color: var(--coral); }
+    .bg-yellow { background-color: var(--yellow); }
+    .bg-sky { background-color: var(--sky); }
+    .bg-green { background-color: var(--green); }
+    .bg-washi { background-color: var(--washi); }
+    .bg-paper { background-color: var(--paper); }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.28rem;
+      line-height: 1.25;
+      letter-spacing: 0.02em;
+    }
+
+    .section-sub {
+      margin: 2px 0 0;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-height: 40px;
+      padding: 7px 14px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-xs);
+      font-size: 0.88rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 0 0 0 var(--ink);
+    }
+
+    .btn-coral { background-color: var(--coral); }
+    .btn-yellow { background-color: var(--yellow); }
+    .btn-sky { background-color: var(--sky); }
+    .btn-green { background-color: var(--green); }
+    .btn-sm {
+      min-height: 34px;
+      padding: 4px 11px;
+      font-size: 0.8rem;
+    }
+
+    .btn-icon {
+      width: 34px;
+      height: 34px;
+      min-height: 34px;
+      padding: 0;
+      border-radius: 12px;
+    }
+
+    /* ========================
+       Hero Section
+       ======================== */
+    .hero-card {
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero-top {
+      padding: 18px 16px 12px;
+      text-align: center;
+      background-color: var(--washi);
+      border-bottom: var(--border);
+      position: relative;
+    }
+
+    .hero-pill-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 12px;
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      background-color: var(--coral);
+    }
+
+    .hero-badge.date-badge {
+      background-color: var(--sky);
+    }
+
+    .hero-title {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      line-height: 1.3;
+      letter-spacing: 0.03em;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 12px;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+    }
+
+    .hero-illustration-wrap {
+      background-color: var(--washi);
+      padding: 10px 10px 0;
+      border-bottom: var(--border);
+      overflow: hidden;
+    }
+
+    .hero-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+    }
+
+    /* Countdown */
+    .countdown-box {
+      padding: 16px;
+      background-color: var(--paper);
+      text-align: center;
+    }
+
+    .countdown-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .countdown-label {
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .cd-tile {
+      border: var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-xs);
+      padding: 10px 4px 8px;
+    }
+
+    .cd-tile:nth-child(1) { background-color: var(--coral); }
+    .cd-tile:nth-child(2) { background-color: var(--yellow); }
+    .cd-tile:nth-child(3) { background-color: var(--sky); }
+    .cd-tile:nth-child(4) { background-color: var(--green); }
+
+    .cd-num {
+      display: block;
+      font-size: 1.55rem;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+
+    .cd-unit {
+      display: block;
+      font-size: 0.78rem;
+      margin-top: 2px;
+    }
+
+    .countdown-status-banner {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: var(--yellow);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-xs);
+      font-size: 1rem;
+    }
+
+    /* ========================
+       Flight Cards
+       ======================== */
+    .flight-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .flight-card {
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .flight-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 16px;
+      border-bottom: var(--border);
+    }
+
+    .flight-tag-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .flight-dir-badge {
+      padding: 2px 10px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+    }
+
+    .flight-date-text {
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .flight-body {
+      padding: 16px;
+    }
+
+    .flight-route-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .airport-col {
+      min-width: 0;
+    }
+
+    .airport-col.right {
+      text-align: right;
+    }
+
+    .airport-code {
+      font-size: 1.75rem;
+      line-height: 1.1;
+      letter-spacing: 0.04em;
+    }
+
+    .airport-name {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+
+    .airport-time {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 10px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+    }
+
+    .flight-mid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      min-width: 78px;
+    }
+
+    .flight-no-pill {
+      padding: 2px 9px;
+      background-color: var(--yellow);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .flight-meta {
+      border-top: 3px dashed var(--ink);
+      padding-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 0.86rem;
+    }
+
+    .flight-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .meta-label {
+      color: var(--ink-soft);
+    }
+
+    /* ========================
+       Daily Itinerary & Timeline
+       ======================== */
+    .day-tabs-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 12px;
+      scrollbar-width: none;
+    }
+
+    .day-tabs-wrap::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-tab {
+      flex: 0 0 auto;
+      min-width: 78px;
+      padding: 9px 12px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-xs);
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .day-tab .day-tab-num {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--ink-soft);
+    }
+
+    .day-tab .day-tab-date {
+      display: block;
+      font-size: 0.98rem;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .day-tab .day-tab-dot {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 1px 7px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      background-color: var(--coral);
+      font-size: 0.68rem;
+      line-height: 1.2;
+    }
+
+    .day-tab.active {
+      background-color: var(--yellow);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .day-tab.active .day-tab-num {
+      color: var(--ink);
+    }
+
+    .day-tab-add {
+      min-width: 54px;
+      background-color: var(--washi);
+      border-style: dashed;
+    }
+
+    .day-panel {
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+
+    .day-banner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      margin-bottom: 18px;
+    }
+
+    .day-banner-title {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.3;
+    }
+
+    .day-banner-sub {
+      margin: 4px 0 0;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+    }
+
+    .day-banner-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 26px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 10px;
+      bottom: 10px;
+      width: 3px;
+      background-color: var(--ink);
+      border-radius: 3px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 16px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -26px;
+      top: 16px;
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      border: var(--border);
+      background-color: var(--sky);
+      z-index: 2;
+    }
+
+    .timeline-card {
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-xs);
+      padding: 13px 14px;
+    }
+
+    .timeline-card.must-go-card {
+      background-color: var(--paper);
+    }
+
+    .tl-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .tl-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .time-pill {
+      padding: 2px 10px;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .must-go-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 10px;
+      background-color: var(--coral);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .transport-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 10px;
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+    }
+
+    .tl-title {
+      margin: 0 0 6px;
+      font-size: 1.06rem;
+      line-height: 1.35;
+    }
+
+    .tl-detail-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+
+    .tl-map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+
+    .tl-note {
+      margin: 6px 0 0;
+      padding: 8px 10px;
+      background-color: var(--paper);
+      border: 2px dashed var(--ink);
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      white-space: pre-wrap;
+    }
+
+    .tl-actions {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 26px 14px;
+      background-color: var(--washi);
+      border: 3px dashed var(--ink);
+      border-radius: var(--radius-lg);
+    }
+
+    .empty-state p {
+      margin: 0 0 12px;
+      color: var(--ink-soft);
+    }
+
+    /* ========================
+       Accommodation Section
+       ======================== */
+    .hotel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hotel-card {
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hotel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 11px 16px;
+      background-color: var(--green);
+      border-bottom: var(--border);
+    }
+
+    .hotel-name {
+      margin: 0;
+      font-size: 1.08rem;
+    }
+
+    .hotel-body {
+      padding: 14px 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .hotel-dates-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .hotel-date-box {
+      padding: 9px 12px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .hotel-date-box small {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--ink-soft);
+    }
+
+    .hotel-date-box strong {
+      display: block;
+      font-size: 0.94rem;
+      margin-top: 2px;
+    }
+
+    .hotel-info-row {
+      font-size: 0.88rem;
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    /* ========================
+       Checklists (Todo / Pre-trip / Packing)
+       ======================== */
+    .progress-wrap {
+      margin-bottom: 14px;
+    }
+
+    .progress-text {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      height: 16px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-right: 3px solid var(--ink);
+      transition: width 0.25s ease;
+    }
+
+    .progress-fill.zero {
+      border-right: none;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+
+    .filter-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      flex: 0 0 auto;
+      padding: 5px 12px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background-color: var(--yellow);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .quick-add-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .text-input, .select-input, .textarea-input {
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 13px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .text-input:focus, .select-input:focus, .textarea-input:focus {
+      background-color: var(--paper);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .textarea-input {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .quick-add-row .text-input {
+      flex: 1 1 170px;
+    }
+
+    .quick-add-row .select-input {
+      flex: 0 1 140px;
+      width: auto;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      transition: background-color 0.15s ease;
+    }
+
+    .check-item.done {
+      background-color: var(--paper);
+    }
+
+    .check-box-btn {
+      width: 28px;
+      height: 28px;
+      flex: 0 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: 9px;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .check-item.done .check-box-btn {
+      background-color: var(--green);
+    }
+
+    .check-content {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .check-text {
+      display: block;
+      font-size: 0.94rem;
+      word-break: break-word;
+    }
+
+    .check-item.done .check-text {
+      text-decoration: line-through;
+      color: var(--ink-soft);
+    }
+
+    .check-tag {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 1px 8px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      font-size: 0.72rem;
+    }
+
+    .check-item-actions {
+      display: flex;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    /* ========================
+       Modal Dialog
+       ======================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background-color: rgba(62, 58, 57, 0.45);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    @media (min-width: 600px) {
+      .modal-backdrop {
+        align-items: center;
+      }
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 520px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background-color: var(--paper);
+      border: var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: 18px 16px;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: var(--border);
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 1.16rem;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.84rem;
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background-color: var(--washi);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+    }
+
+    .checkbox-field input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      accent-color: var(--coral);
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: var(--border);
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      transform: translateX(-50%) translateY(100px);
+      z-index: 300;
+      padding: 9px 18px;
+      background-color: var(--yellow);
+      border: var(--border);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 8px 14px 20px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    /* ========================
+       Animations
+       ======================== */
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    @keyframes planeGlide {
+      0%, 100% { transform: translate(0px, 0px) rotate(-2deg); }
+      50% { transform: translate(8px, -7px) rotate(2deg); }
+    }
+
+    @keyframes cloudDrift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(12px); }
+    }
+
+    @keyframes cloudDriftReverse {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-10px); }
+    }
+
+    @keyframes trainChug {
+      0%, 100% { transform: translate(0px, 0px); }
+      25% { transform: translate(5px, -1.5px); }
+      50% { transform: translate(10px, 0px); }
+      75% { transform: translate(5px, -1.5px); }
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.75); opacity: 0.65; }
+    }
+
+    @keyframes sunNod {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(8deg); }
+    }
+
+    @keyframes wheelSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes miniBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+
+    @keyframes tabBounce {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.1, 0.9) translateY(-4px); }
+      65% { transform: scale(0.95, 1.05) translateY(0px); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes panelBounceIn {
+      0% { opacity: 0; transform: translateY(14px) scale(0.97); }
+      60% { opacity: 1; transform: translateY(-4px) scale(1.01); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes cardPopIn {
+      0% { opacity: 0; transform: translateY(12px) scale(0.97); }
+      70% { opacity: 1; transform: translateY(-3px) scale(1.01); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .anim-plane { animation: planeGlide 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-cloud-1 { animation: cloudDrift 7s ease-in-out infinite; }
+    .anim-cloud-2 { animation: cloudDriftReverse 8.5s ease-in-out infinite; }
+    .anim-train { animation: trainChug 5s ease-in-out infinite; }
+    .anim-star { animation: starTwinkle 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-star-delay { animation: starTwinkle 3.1s ease-in-out 0.9s infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-sun { animation: sunNod 5.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-wheel { animation: wheelSpin 26s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-float { animation: floatGentle 3.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-mini-bob { animation: miniBob 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+    .bounce-tab { animation: tabBounce 0.42s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .bounce-panel { animation: panelBounceIn 0.42s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .bounce-card { animation: cardPopIn 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+
+    /* Reduced Motion: OS preference AND manual toggle */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+
+    html.reduce-motion {
+      scroll-behavior: auto;
+    }
+
+    html.reduce-motion *,
+    html.reduce-motion *::before,
+    html.reduce-motion *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================
+       Sticky Top Navigation
+       ======================== -->
+  <header class="top-nav">
+    <div class="top-nav-inner">
+      <div class="nav-bar-row">
+        <a href="#home" class="brand-chip" id="navBrandText">🗼 東京 3/5–3/9</a>
+        <div class="nav-actions">
+          <button type="button" class="icon-pill-btn" id="motionToggleBtn" aria-pressed="false" title="切換減少動態效果">
+            <span id="motionToggleLabel">✨ 動畫開</span>
+          </button>
+          <button type="button" class="icon-pill-btn" id="backupBtn" title="備份、匯入或重設資料">
+            💾 備份
+          </button>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="行程分區選單">
+        <a class="nav-link active" href="#home">🏠 首頁</a>
+        <a class="nav-link" href="#flights">✈️ 航班</a>
+        <a class="nav-link" href="#itinerary">🗓️ 每日行程</a>
+        <a class="nav-link" href="#hotel">🏨 住宿</a>
+        <a class="nav-link" href="#todo">📝 待辦</a>
+        <a class="nav-link" href="#pretrip">🎫 出發前</a>
+        <a class="nav-link" href="#packing">🧳 行李</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ========================
+         Hero Section
+         ======================== -->
+    <section id="home">
+      <div class="hero-card">
+        <div class="hero-top">
+          <div class="hero-pill-row">
+            <span class="hero-badge" id="heroTag">🎤 東京巨蛋 aespa 演唱會</span>
+            <span class="hero-badge date-badge" id="heroDateRange">2027/03/05 – 03/09</span>
+          </div>
+          <h1 class="hero-title" id="heroTitle">東京巨蛋 aespa 應援小旅行</h1>
+          <p class="hero-subtitle" id="heroSubtitle">松山 TSA ✈ 羽田 HND · 5天4夜自由行手帳</p>
+          <button type="button" class="btn btn-sm btn-yellow" id="editTripBtn">✏️ 編輯標題與出發日</button>
+        </div>
+
+        <!-- Hand-drawn Japanese Picture-book SVG: Tokyo Dome + Big-O + Tokyo Tower + Mt. Fuji + Airplane + Sobu Line Train -->
+        <div class="hero-illustration-wrap">
+          <svg class="hero-svg" viewBox="0 0 600 305" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="日系繪本風東京旅遊插圖：包含東京巨蛋、摩天輪、東京鐵塔、富士山、飛往羽田的飛機與東京電車">
+            <!-- Washi Sky Canvas -->
+            <rect x="0" y="0" width="600" height="305" fill="#FFFCF6" />
+
+            <!-- Soft Decorative Sun -->
+            <g class="anim-sun">
+              <circle cx="62" cy="56" r="22" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" />
+              <line x1="62" y1="22" x2="62" y2="28" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="62" y1="84" x2="62" y2="90" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="28" y1="56" x2="34" y2="56" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="90" y1="56" x2="96" y2="56" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="38" y1="32" x2="43" y2="37" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="81" y1="75" x2="86" y2="80" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="86" y1="32" x2="81" y2="37" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="43" y1="75" x2="38" y2="80" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+            </g>
+
+            <!-- Drifting Clouds -->
+            <g class="anim-cloud-1">
+              <path d="M122 68 H186 C195 68 200 61 198 53 C196 46 189 43 182 45 C179 34 166 30 156 36 C149 28 134 31 131 43 C121 43 114 50 115 59 C116 64 119 68 122 68 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+            </g>
+            <g class="anim-cloud-2">
+              <path d="M480 78 H536 C544 78 549 71 547 64 C545 58 539 55 533 57 C530 47 517 44 508 50 C501 44 489 48 487 57 C479 57 473 63 474 70 C474 74 477 78 480 78 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+            </g>
+
+            <!-- Flight Path & Cute Airplane (TSA -> HND) -->
+            <path d="M250 76 Q315 92 364 62" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round" />
+            <g class="anim-plane">
+              <!-- Wing back -->
+              <path d="M398 46 L418 33 L426 37 L414 48 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Tail fin -->
+              <path d="M372 52 L364 36 L376 35 L388 50 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Fuselage -->
+              <path d="M368 55 C368 48 378 45 398 45 L432 45 C445 45 454 50 454 56 C454 62 444 65 430 65 L382 65 C372 65 368 61 368 55 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Windows -->
+              <circle cx="434" cy="54" r="3.5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <circle cx="419" cy="54" r="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <circle cx="407" cy="54" r="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <circle cx="395" cy="54" r="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <!-- Front wing -->
+              <path d="M402 59 L421 75 L411 77 L390 61 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+            </g>
+
+            <!-- Mount Fuji (Left Background) -->
+            <g>
+              <path d="M16 244 L78 134 C82 128 96 128 100 134 L162 244 Z"
+                    fill="#A8D3E6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Snow Cap -->
+              <path d="M78 134 C82 128 96 128 100 134 L116 162 L104 156 L95 166 L86 156 L77 166 L66 158 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+            </g>
+
+            <!-- Tokyo Tower (Center-Left) -->
+            <g>
+              <!-- Main Tower Body -->
+              <path d="M188 78 L195 112 L205 165 L224 244 L203 244 L196 218 L180 218 L173 244 L152 244 L171 165 L181 112 Z"
+                    fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- White Stripes -->
+              <polygon points="182,112 194,112 198,132 178,132" fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <polygon points="171,168 205,168 210,188 166,188" fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Upper Deck -->
+              <rect x="176" y="132" width="24" height="11" rx="4" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" />
+              <!-- Main Deck -->
+              <rect x="166" y="162" width="44" height="14" rx="5" fill="#F2A497" stroke="#3E3A39" stroke-width="3" />
+              <!-- Antenna -->
+              <line x1="188" y1="62" x2="188" y2="78" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <circle cx="188" cy="60" r="3.5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+            </g>
+
+            <!-- Tokyo Dome City Big-O Ferris Wheel (Right Background) -->
+            <g>
+              <!-- Support legs -->
+              <line x1="510" y1="244" x2="528" y2="176" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <line x1="560" y1="244" x2="542" y2="176" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" />
+              <!-- Wheel ring -->
+              <g class="anim-wheel">
+                <circle cx="535" cy="176" r="46" fill="none" stroke="#3E3A39" stroke-width="3" />
+                <circle cx="535" cy="176" r="35" fill="none" stroke="#A8D3E6" stroke-width="5" />
+                <circle cx="535" cy="176" r="33" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+                <!-- Cute Gondolas -->
+                <circle cx="535" cy="130" r="7" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="581" cy="176" r="7" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="535" cy="222" r="7" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="489" cy="176" r="7" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="567" cy="144" r="6.5" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="567" cy="208" r="6.5" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="503" cy="144" r="6.5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+                <circle cx="503" cy="208" r="6.5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5" />
+              </g>
+            </g>
+
+            <!-- Concert Sparkles & Music Notes Above Tokyo Dome -->
+            <g class="anim-star">
+              <path d="M292 118 L296 128 L306 132 L296 136 L292 146 L288 136 L278 132 L288 128 Z"
+                    fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round" />
+            </g>
+            <g class="anim-star-delay">
+              <path d="M432 110 L435 118 L443 121 L435 124 L432 132 L429 124 L421 121 L429 118 Z"
+                    fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round" />
+            </g>
+            <!-- Cute Music Note -->
+            <g class="anim-float">
+              <path d="M358 122 V102 L374 98 V118" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <ellipse cx="354" cy="123" rx="5.5" ry="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5" />
+              <ellipse cx="370" cy="119" rx="5.5" ry="4" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" />
+            </g>
+
+            <!-- TOKYO DOME (Hero Centerpiece!) -->
+            <g>
+              <!-- Iconic Big Egg Roof -->
+              <path d="M248 196 C254 146 314 134 364 134 C414 134 474 146 480 196 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <!-- Quilted Roof Ribs -->
+              <path d="M364 134 V196" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M316 141 C312 162 310 180 310 196" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M412 141 C416 162 418 180 418 196" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M276 160 C272 174 270 185 270 196" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M452 160 C456 174 458 185 458 196" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M262 172 Q364 158 466 172" fill="none" stroke="#3E3A39" stroke-width="2.5" />
+
+              <!-- Dome Rim Band -->
+              <rect x="242" y="192" width="244" height="14" rx="7" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3" />
+
+              <!-- Dome Lower Wall -->
+              <rect x="252" y="206" width="224" height="40" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" />
+
+              <!-- Concert Gate Banner & Arches -->
+              <rect x="314" y="206" width="100" height="16" rx="4" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" />
+              <text x="364" y="218" text-anchor="middle" font-size="10" font-weight="700" fill="#3E3A39">TOKYO DOME</text>
+              <!-- Cute Arch Gates -->
+              <path d="M270 246 V226 A10 10 0 0 1 290 226 V246 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M332 246 V230 A10 10 0 0 1 352 230 V246 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M376 246 V230 A10 10 0 0 1 396 230 V246 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+              <path d="M438 246 V226 A10 10 0 0 1 458 226 V246 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+            </g>
+
+            <!-- Cute Round Trees & Sakura Bushes -->
+            <g>
+              <circle cx="42" cy="232" r="16" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" />
+              <circle cx="62" cy="236" r="12" fill="#F2A497" stroke="#3E3A39" stroke-width="3" />
+              <circle cx="228" cy="235" r="13" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" />
+              <circle cx="496" cy="234" r="14" fill="#F2A497" stroke="#3E3A39" stroke-width="3" />
+              <circle cx="572" cy="232" r="15" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" />
+            </g>
+
+            <!-- Rolling Green Park Ground -->
+            <path d="M0 246 Q150 236 300 246 Q450 254 600 244 L600 305 L0 305 Z"
+                  fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" />
+
+            <!-- Train Track -->
+            <line x1="0" y1="286" x2="600" y2="286" stroke="#3E3A39" stroke-width="3" />
+            <line x1="0" y1="292" x2="600" y2="292" stroke="#3E3A39" stroke-width="2.5" stroke-dasharray="10 12" />
+
+            <!-- Cute JR Sobu-Line Yellow Tokyo Train (To Suidobashi / Tokyo Dome!) -->
+            <g class="anim-train">
+              <!-- Car 2 -->
+              <rect x="148" y="253" width="96" height="31" rx="8" fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" />
+              <rect x="148" y="271" width="96" height="7" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+              <rect x="158" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <rect x="180" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <rect x="202" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <rect x="224" y="259" width="12" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <!-- Connector -->
+              <rect x="244" y="261" width="10" height="17" fill="#3E3A39" />
+              <!-- Car 1 (Front) -->
+              <path d="M254 253 H342 C350 253 356 260 356 269 V278 C356 282 353 284 349 284 H254 Z"
+                    fill="#FFFFFF" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" />
+              <rect x="254" y="271" width="102" height="7" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" />
+              <rect x="264" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <rect x="286" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <rect x="308" y="259" width="16" height="9" rx="3" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <path d="M332 259 H345 C349 259 351 262 351 266 V268 H332 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2" />
+              <!-- Headlight -->
+              <circle cx="350" cy="276" r="2.8" fill="#F2A497" stroke="#3E3A39" stroke-width="2" />
+              <!-- Wheels -->
+              <circle cx="170" cy="285" r="5" fill="#3E3A39" />
+              <circle cx="222" cy="285" r="5" fill="#3E3A39" />
+              <circle cx="276" cy="285" r="5" fill="#3E3A39" />
+              <circle cx="332" cy="285" r="5" fill="#3E3A39" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown-box">
+          <div class="countdown-label-row">
+            <span class="countdown-label" id="countdownHeading">⏳ 距離松山機場出發還有</span>
+          </div>
+          <div id="countdownContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         Flights Section
+         ======================== -->
+    <section id="flights">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-icon bg-sky">
+            <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 18 L12 15 L15 6 L19 7 L18 14 L27 12 C29 11.5 30 13 29 14.5 L21 19 L22 26 L18 26 L15 20 L8 22 L6 25 L4 24 L5 20 Z"
+                    fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="section-title">航班資訊</h2>
+            <p class="section-sub">松山 TSA ↔ 羽田 HND（點編輯填入實際班次）</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm btn-sky" id="addFlightBtn">＋ 新增</button>
+      </div>
+
+      <div class="flight-list" id="flightList"></div>
+    </section>
+
+    <!-- ========================
+         Daily Itinerary Section
+         ======================== -->
+    <section id="itinerary">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-icon bg-yellow">
+            <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="5" y="7" width="22" height="20" rx="5" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" />
+              <line x1="5" y1="13" x2="27" y2="13" stroke="#3E3A39" stroke-width="2.6" />
+              <line x1="11" y1="4" x2="11" y2="9" stroke="#3E3A39" stroke-width="2.6" stroke-linecap="round" />
+              <line x1="21" y1="4" x2="21" y2="9" stroke="#3E3A39" stroke-width="2.6" stroke-linecap="round" />
+              <circle cx="16" cy="20" r="3" fill="#F2A497" stroke="#3E3A39" stroke-width="2" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="section-title">每日行程</h2>
+            <p class="section-sub">上方切換日期 · 支援自由編輯與標記必去</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm btn-coral" id="addActivityBtn">＋ 新增行程</button>
+      </div>
+
+      <div class="day-tabs-wrap" id="dayTabs" role="tablist" aria-label="旅行日期切換"></div>
+      <div class="day-panel" id="dayPanel" role="tabpanel"></div>
+    </section>
+
+    <!-- ========================
+         Accommodation Section
+         ======================== -->
+    <section id="hotel">
+      <div class="section-header">
+        <div class="section-title-group">
+          <div class="section-icon bg-green">
+            <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M5 15 L16 6 L27 15 V26 H5 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" stroke-linejoin="round" />
+              <rect x="13" y="18" width="6" height="8" rx="1.5" fill="#F2A497" stroke="#3E3A39" stroke-width="2.4" />
+              <circle cx="16" cy="12" r="2.2" fill="#F6D27A" stroke="#3E3A39" stroke-width="2" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="section-title">住宿資訊</h2>
+            <p class="section-sub">飯店地址、入住退房與訂房代號</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm btn-green" id="addHotelBtn">＋ 新增住宿</button>
+      </div>
+
+      <div class="hotel-list" id="hotelList"></div>
+    </section>
+
+    <!-- ========================
+         To-Do List Section
+         ======================== -->
+    <section id="todo">
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-icon bg-coral">
+              <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="7" y="5" width="18" height="22" rx="4" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" />
+                <path d="M11 13 L14 16 L21 10" stroke="#3E3A39" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="11" y1="21" x2="21" y2="21" stroke="#3E3A39" stroke-width="2.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="section-title">待辦清單</h2>
+              <p class="section-sub">票券、預約、應援準備事項</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-wrap" id="todoProgress"></div>
+
+        <form class="quick-add-row" id="todoAddForm">
+          <input type="text" class="text-input" id="todoInput" placeholder="輸入待辦事項（例如：確認巨蛋周邊預購）" required />
+          <button type="submit" class="btn btn-coral">＋ 新增</button>
+        </form>
+
+        <ul class="check-list" id="todoList"></ul>
+      </div>
+    </section>
+
+    <!-- ========================
+         Pre-Trip Checklist Section
+         ======================== -->
+    <section id="pretrip">
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-icon bg-sky">
+              <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="7" y="4" width="18" height="24" rx="4" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" />
+                <circle cx="16" cy="14" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.4" />
+                <line x1="11" y1="23" x2="21" y2="23" stroke="#3E3A39" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="section-title">出發前清單</h2>
+              <p class="section-sub">依時間點逐項確認，安心飛羽田</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-wrap" id="pretripProgress"></div>
+        <div class="filter-pills" id="pretripFilters"></div>
+
+        <form class="quick-add-row" id="pretripAddForm">
+          <input type="text" class="text-input" id="pretripInput" placeholder="新增出發前確認項目..." required />
+          <select class="select-input" id="pretripStageSelect" aria-label="時間階段">
+            <option value="1個月前">1個月前</option>
+            <option value="1週前">1週前</option>
+            <option value="前1天">前1天</option>
+            <option value="出發當天">出發當天</option>
+          </select>
+          <button type="submit" class="btn btn-sky">＋ 新增</button>
+        </form>
+
+        <ul class="check-list" id="pretripList"></ul>
+      </div>
+    </section>
+
+    <!-- ========================
+         Packing List Section
+         ======================== -->
+    <section id="packing">
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-icon bg-yellow">
+              <svg class="anim-mini-bob" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="6" y="10" width="20" height="17" rx="4" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.6" />
+                <path d="M12 10 V6 H20 V10" stroke="#3E3A39" stroke-width="2.6" stroke-linejoin="round" />
+                <line x1="12" y1="10" x2="12" y2="27" stroke="#3E3A39" stroke-width="2.4" />
+                <line x1="20" y1="10" x2="20" y2="27" stroke="#3E3A39" stroke-width="2.4" />
+                <circle cx="16" cy="18" r="2.5" fill="#F2A497" stroke="#3E3A39" stroke-width="2" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="section-title">行李清單</h2>
+              <p class="section-sub">含演唱會應援裝備與 3 月東京保暖衣物</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-wrap" id="packingProgress"></div>
+        <div class="filter-pills" id="packingFilters"></div>
+
+        <form class="quick-add-row" id="packingAddForm">
+          <input type="text" class="text-input" id="packingInput" placeholder="新增行李物品（例如：應援扇、暖暖包）" required />
+          <select class="select-input" id="packingCatSelect" aria-label="行李分類">
+            <option value="演唱會應援">🎤 演唱會應援</option>
+            <option value="證件錢包">🪪 證件錢包</option>
+            <option value="衣物穿搭">🧥 衣物穿搭</option>
+            <option value="3C與日用">🔌 3C與日用</option>
+            <option value="其他">🎀 其他</option>
+          </select>
+          <button type="submit" class="btn btn-yellow">＋ 新增</button>
+        </form>
+
+        <ul class="check-list" id="packingList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ✨ 所有編輯都會自動儲存在此裝置的瀏覽器中 · 可點擊右上角「備份」匯出給手機同步
+  </footer>
+
+  <!-- ========================
+       Reusable Modal Container
+       ======================== -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">編輯</h3>
+        <button type="button" class="btn btn-icon" id="modalCloseBtn" aria-label="關閉視窗">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'tokyo_aespa_trip_v1';
+      const MOTION_KEY = 'tokyo_aespa_reduce_motion_v1';
+
+      const TRANSPORT_META = {
+        plane:  { label: '飛機',     emoji: '✈️', color: '#A8D3E6' },
+        train:  { label: '電車/地鐵', emoji: '🚃', color: '#B9DAA5' },
+        bus:    { label: '單軌/巴士', emoji: '🚌', color: '#F6D27A' },
+        walk:   { label: '步行',     emoji: '🚶', color: '#F2A497' },
+        taxi:   { label: '計程車',   emoji: '🚕', color: '#FFFCF6' },
+        none:   { label: '定點活動', emoji: '📍', color: '#FFFFFF' }
+      };
+
+      const STAGE_COLORS = {
+        '1個月前': '#F2A497',
+        '1週前':   '#F6D27A',
+        '前1天':   '#A8D3E6',
+        '出發當天': '#B9DAA5'
+      };
+
+      const PACKING_CAT_COLORS = {
+        '演唱會應援': '#F2A497',
+        '證件錢包':   '#F6D27A',
+        '衣物穿搭':   '#A8D3E6',
+        '3C與日用':   '#B9DAA5',
+        '其他':       '#FFFCF6'
+      };
+
+      function uid() {
+        return 'id_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 7);
+      }
+
+      function getDefaultData() {
+        return {
+          trip: {
+            brand: '🗼 東京 3/5–3/9',
+            tag: '🎤 東京巨蛋 aespa 演唱會',
+            title: '東京巨蛋 aespa 應援小旅行',
+            subtitle: '松山 TSA ✈ 羽田 HND · 5天4夜自由行手帳',
+            dateRange: '2027/03/05 (五) – 03/09 (二)',
+            departureDate: '2027-03-05T09:00',
+            returnDate: '2027-03-09T18:00'
+          },
+          flights: [
+            {
+              id: 'fl_out',
+              direction: '去程',
+              color: 'sky',
+              date: '3/5 (五)',
+              airline: '待編輯航空',
+              flightNo: '待填入班次',
+              fromCode: 'TSA',
+              fromName: '台北松山機場',
+              fromTerminal: '第 1 航廈',
+              departTime: '09:00',
+              toCode: 'HND',
+              toName: '東京羽田機場',
+              toTerminal: '第 3 航廈',
+              arriveTime: '13:00',
+              bookingRef: '待填寫',
+              note: '點右上角「編輯」即可更新航班代號、時間與託運行李額度'
+            },
+            {
+              id: 'fl_ret',
+              direction: '回程',
+              color: 'coral',
+              date: '3/9 (二)',
+              airline: '待編輯航空',
+              flightNo: '待填入班次',
+              fromCode: 'HND',
+              fromName: '東京羽田機場',
+              fromTerminal: '第 3 航廈',
+              departTime: '14:00',
+              toCode: 'TSA',
+              toName: '台北松山機場',
+              toTerminal: '第 1 航廈',
+              arriveTime: '17:00',
+              bookingRef: '待填寫',
+              note: '羽田機場免稅店可預留時間逛伴手禮'
+            }
+          ],
+          days: [
+            {
+              id: 'day_1',
+              shortDate: '3/5',
+              weekday: '五',
+              badge: '出發',
+              title: 'Day 1 · 台北松山 ✈ 東京羽田',
+              subtitle: '抵達東京、飯店 Check-in、市區暖身散步',
+              items: [
+                {
+                  id: 'act_101',
+                  time: '09:00',
+                  title: '松山機場出發 → 抵達東京羽田機場',
+                  location: '羽田機場第3航廈',
+                  transport: 'plane',
+                  transportNote: '松山 TSA → 羽田 HND（約 3 小時）',
+                  mustGo: false,
+                  note: '起飛前 2 小時抵達松山機場報到，記得先填好 Visit Japan Web'
+                },
+                {
+                  id: 'act_102',
+                  time: '14:30',
+                  title: '前往市區飯店寄放行李 / Check-in',
+                  location: '東京市區飯店',
+                  transport: 'bus',
+                  transportNote: '東京單軌電車 / 京急線進市區',
+                  mustGo: false,
+                  note: '可依實際住宿地點手動編輯交通方式與路線'
+                },
+                {
+                  id: 'act_103',
+                  time: '18:00',
+                  title: '市區晚餐＆採買演唱會小物',
+                  location: '待編輯（可填新宿／原宿／上野等）',
+                  transport: 'train',
+                  transportNote: 'JR / 東京地鐵',
+                  mustGo: false,
+                  note: '順便買水、喉糖、備用電池，早點休息養足體力！'
+                }
+              ]
+            },
+            {
+              id: 'day_2',
+              shortDate: '3/6',
+              weekday: '六',
+              badge: '★巨蛋D1',
+              title: 'Day 2 · aespa 東京巨蛋演唱會 Day 1',
+              subtitle: '巨蛋周邊、拍照打卡、迎接演唱會第一天！',
+              items: [
+                {
+                  id: 'act_201',
+                  time: '11:00',
+                  title: '上午自由行程 / 早午餐',
+                  location: '待編輯',
+                  transport: 'train',
+                  transportNote: '東京地鐵 / JR',
+                  mustGo: false,
+                  note: '保留體力，別逛太累～'
+                },
+                {
+                  id: 'act_202',
+                  time: '14:00',
+                  title: '抵達東京巨蛋：買周邊＆旗幟拍照',
+                  location: '東京巨蛋 Tokyo Dome',
+                  transport: 'train',
+                  transportNote: 'JR總武線「水道橋站」或丸之內線「後樂園站」',
+                  mustGo: true,
+                  note: '檢查手燈電量、票券 QR Code、護照影本或證件'
+                },
+                {
+                  id: 'act_203',
+                  time: '17:00',
+                  title: 'aespa 東京巨蛋演唱會 Day 1 開唱！',
+                  location: '東京巨蛋 Tokyo Dome',
+                  transport: 'walk',
+                  transportNote: '依門票指定入口（Gate）進場',
+                  mustGo: true,
+                  note: '實際開場／開演時間請依官方公告點擊編輯修改 🎤✨'
+                }
+              ]
+            },
+            {
+              id: 'day_3',
+              shortDate: '3/7',
+              weekday: '日',
+              badge: '★巨蛋D2',
+              title: 'Day 3 · aespa 東京巨蛋演唱會 Day 2',
+              subtitle: '第二天繼續全力應援，散場吃慶功宵夜！',
+              items: [
+                {
+                  id: 'act_301',
+                  time: '11:30',
+                  title: '咖啡廳早午餐 / 輕鬆逛街',
+                  location: '待編輯（例如：神保町／神樂坂／表參道）',
+                  transport: 'train',
+                  transportNote: '東京地鐵',
+                  mustGo: false,
+                  note: '神保町與神樂坂離水道橋很近，很適合開唱前散步'
+                },
+                {
+                  id: 'act_302',
+                  time: '16:00',
+                  title: 'aespa 東京巨蛋演唱會 Day 2 開唱！',
+                  location: '東京巨蛋 Tokyo Dome',
+                  transport: 'train',
+                  transportNote: 'JR「水道橋站」／地鐵「後樂園站」',
+                  mustGo: true,
+                  note: '週日場次通常較早開演，記得再次核對門票開演時間！'
+                },
+                {
+                  id: 'act_303',
+                  time: '20:30',
+                  title: '演唱會慶功晚餐',
+                  location: '待編輯（燒肉／拉麵／居酒屋）',
+                  transport: 'walk',
+                  transportNote: '散場人潮多，建議提前預約餐廳',
+                  mustGo: false,
+                  note: '可點擊編輯加入預約餐廳名稱與時間'
+                }
+              ]
+            },
+            {
+              id: 'day_4',
+              shortDate: '3/8',
+              weekday: '一',
+              badge: '自由玩',
+              title: 'Day 4 · 東京自由逛街日',
+              subtitle: '景點巡禮、唱片行、咖啡廳與伴手禮大採買',
+              items: [
+                {
+                  id: 'act_401',
+                  time: '10:30',
+                  title: '上午行程（可自行編輯）',
+                  location: '待編輯（例如：淺草／澀谷／新宿／銀座）',
+                  transport: 'train',
+                  transportNote: '東京地鐵 / JR 山手線',
+                  mustGo: false,
+                  note: '點下方「編輯」或上方「＋ 新增行程」自由安排這天行程'
+                },
+                {
+                  id: 'act_402',
+                  time: '15:00',
+                  title: '澀谷 Tower Records / 逛街買伴手禮',
+                  location: '澀谷',
+                  transport: 'train',
+                  transportNote: 'JR 山手線 / 銀座線',
+                  mustGo: false,
+                  note: '可自由改成你想去的景點、快閃店或甜點店'
+                }
+              ]
+            },
+            {
+              id: 'day_5',
+              shortDate: '3/9',
+              weekday: '二',
+              badge: '回家',
+              title: 'Day 5 · 東京羽田 ✈ 台北松山',
+              subtitle: '退房整理戰利品、前往羽田機場搭機返台',
+              items: [
+                {
+                  id: 'act_501',
+                  time: '10:00',
+                  title: '飯店退房＆最後補貨',
+                  location: '飯店周邊',
+                  transport: 'walk',
+                  transportNote: '檢查護照、手燈與充電器是否遺漏',
+                  mustGo: false,
+                  note: '記得把液體與剪刀類放進託運行李，行動電源與鋰電池放隨身'
+                },
+                {
+                  id: 'act_502',
+                  time: '11:30',
+                  title: '前往羽田機場第 3 航廈',
+                  location: '羽田機場第3航廈',
+                  transport: 'bus',
+                  transportNote: '東京單軌電車 / 京急線',
+                  mustGo: false,
+                  note: '羽田往松山超方便！可逛江戶小路吃最後一餐'
+                },
+                {
+                  id: 'act_503',
+                  time: '14:00',
+                  title: '羽田起飛 → 平安返抵松山機場',
+                  location: '台北松山機場',
+                  transport: 'plane',
+                  transportNote: '羽田 HND → 松山 TSA',
+                  mustGo: false,
+                  note: '帶著滿滿的巨蛋回憶回家 💖'
+                }
+              ]
+            }
+          ],
+          hotels: [
+            {
+              id: 'ht_1',
+              name: '待編輯住宿飯店（建議：水道橋／後樂園／上野／新宿）',
+              checkIn: '3/5 (五) 15:00',
+              checkOut: '3/9 (二) 11:00',
+              nights: '4 晚',
+              station: '待填寫（例如：JR水道橋站 步行 5 分）',
+              address: '點「編輯」填入飯店英文或日文地址，會自動產生 Google 地圖連結',
+              bookingRef: '待填寫',
+              note: '可備註是否含早餐、能不能提前寄放行李、付款狀態'
+            }
+          ],
+          todos: [
+            { id: 'td_1', text: '確認 3/6、3/7 aespa 東京巨蛋演唱會取票方式與入場規定', done: false },
+            { id: 'td_2', text: '預訂松山 ↔ 羽田來回機票並回填航班卡片', done: false },
+            { id: 'td_3', text: '預訂 3/5–3/9 東京住宿飯店', done: false },
+            { id: 'td_4', text: '購買日本上網 eSIM / SIM 卡或開通漫遊', done: false },
+            { id: 'td_5', text: '測試手燈是否能正常亮燈，準備全新備用電池', done: false },
+            { id: 'td_6', text: '確認想吃的餐廳是否需要提前預約（特別是演唱會散場後）', done: false }
+          ],
+          pretrip: [
+            { id: 'pt_1', text: '確認護照效期超過 6 個月', stage: '1個月前', done: false },
+            { id: 'pt_2', text: '投保海外旅平險＋不便險', stage: '1個月前', done: false },
+            { id: 'pt_3', text: '填寫 Visit Japan Web（入境審查＆海關申報 QR Code）', stage: '1週前', done: false },
+            { id: 'pt_4', text: '手機 Apple Wallet 綁定／儲值 Suica 或準備實體交通卡', stage: '1週前', done: false },
+            { id: 'pt_5', text: '兌換日幣現金＆確認海外刷卡回饋信用卡', stage: '1週前', done: false },
+            { id: 'pt_6', text: '截圖備份機票、飯店訂房確認信、演唱會門票資訊', stage: '前1天', done: false },
+            { id: 'pt_7', text: '確認日本東京天氣預報調整外套厚度', stage: '前1天', done: false },
+            { id: 'pt_8', text: '行動電源充飽電、確認網路 eSIM 安裝完成', stage: '出發當天', done: false }
+          ],
+          packing: [
+            { id: 'pk_1', text: 'aespa 官方應援手燈', category: '演唱會應援', done: false },
+            { id: 'pk_2', text: '全新備用電池（AAA 鹼性電池）', category: '演唱會應援', done: false },
+            { id: 'pk_3', text: '演唱會門票憑證 / 身分證件', category: '演唱會應援', done: false },
+            { id: 'pk_4', text: '望遠鏡（巨蛋看台超好用！）', category: '演唱會應援', done: false },
+            { id: 'pk_5', text: '小卡、娃娃、應援小包', category: '演唱會應援', done: false },
+            { id: 'pk_6', text: '護照（務必再三確認！）', category: '證件錢包', done: false },
+            { id: 'pk_7', text: '日幣現金、信用卡、零錢包', category: '證件錢包', done: false },
+            { id: 'pk_8', text: '防風外套＆保暖衣物（3月初東京早晚偏冷）', category: '衣物穿搭', done: false },
+            { id: 'pk_9', text: '好走的鞋子（看演唱會＋逛街必備）', category: '衣物穿搭', done: false },
+            { id: 'pk_10', text: '行動電源、充電線、多孔充電頭', category: '3C與日用', done: false },
+            { id: 'pk_11', text: '常備藥、喉糖、保濕護唇膏、休足時間', category: '3C與日用', done: false },
+            { id: 'pk_12', text: '摺疊傘＆購物袋（裝周邊戰利品）', category: '其他', done: false }
+          ]
+        };
+      }
+
+      /* ========================
+         State & Storage Helpers
+         ======================== */
+      function loadData() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return getDefaultData();
+          const parsed = JSON.parse(raw);
+          if (!parsed || !parsed.trip || !Array.isArray(parsed.days)) {
+            return getDefaultData();
+          }
+          return parsed;
+        } catch (e) {
+          return getDefaultData();
+        }
+      }
+
+      let state = loadData();
+      let activeDayId = state.days[0] ? state.days[0].id : null;
+      let pretripFilter = '全部';
+      let packingFilter = '全部';
+      let reduceMotionManual = false;
+
+      function saveData(message) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage quota / private mode restrictions gracefully
+        }
+        if (message) showToast(message);
+      }
+
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+      }
+
+      /* ========================
+         Reduced Motion Support
+         ======================== */
+      function initMotionPreference() {
+        try {
+          const saved = localStorage.getItem(MOTION_KEY);
+          if (saved === 'true') {
+            reduceMotionManual = true;
+          } else if (saved === null && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            reduceMotionManual = true;
+          }
+        } catch (e) {}
+        applyMotionPreference();
+      }
+
+      function applyMotionPreference() {
+        const btn = document.getElementById('motionToggleBtn');
+        const label = document.getElementById('motionToggleLabel');
+        document.documentElement.classList.toggle('reduce-motion', reduceMotionManual);
+        btn.setAttribute('aria-pressed', String(reduceMotionManual));
+        btn.classList.toggle('active-toggle', reduceMotionManual);
+        label.textContent = reduceMotionManual ? '🌿 減動態' : '✨ 動畫開';
+      }
+
+      document.getElementById('motionToggleBtn').addEventListener('click', () => {
+        reduceMotionManual = !reduceMotionManual;
+        try { localStorage.setItem(MOTION_KEY, String(reduceMotionManual)); } catch (e) {}
+        applyMotionPreference();
+        showToast(reduceMotionManual ? '已開啟「減少動態效果」' : '已恢復繪本動畫效果 ✨');
+      });
+
+      /* ========================
+         Render: Hero & Countdown
+         ======================== */
+      function renderHero() {
+        document.getElementById('navBrandText').textContent = state.trip.brand || '🗼 東京行程';
+        document.getElementById('heroTag').textContent = state.trip.tag || '';
+        document.getElementById('heroDateRange').textContent = state.trip.dateRange || '';
+        document.getElementById('heroTitle').textContent = state.trip.title || '';
+        document.getElementById('heroSubtitle').textContent = state.trip.subtitle || '';
+        document.title = (state.trip.title || '旅遊行程') + '｜行程手帳';
+        renderCountdown();
+      }
+
+      function renderCountdown() {
+        const heading = document.getElementById('countdownHeading');
+        const box = document.getElementById('countdownContainer');
+        const now = new Date();
+        const dep = new Date(state.trip.departureDate || '2027-03-05T09:00');
+        const ret = new Date(state.trip.returnDate || '2027-03-09T18:00');
+
+        if (isNaN(dep.getTime())) {
+          heading.textContent = '⏳ 尚未設定出發日期';
+          box.innerHTML = '<div class="countdown-status-banner">點上方「編輯標題與出發日」設定倒數時間</div>';
+          return;
+        }
+
+        const diffMs = dep.getTime() - now.getTime();
+        if (diffMs > 0) {
+          heading.textContent = '⏳ 距離松山機場出發還有';
+          const totalSec = Math.floor(diffMs / 1000);
+          const days = Math.floor(totalSec / 86400);
+          const hours = Math.floor((totalSec % 86400) / 3600);
+          const mins = Math.floor((totalSec % 3600) / 60);
+          const secs = totalSec % 60;
+          box.innerHTML = `
+            <div class="countdown-grid">
+              <div class="cd-tile"><span class="cd-num">${days}</span><span class="cd-unit">天</span></div>
+              <div class="cd-tile"><span class="cd-num">${String(hours).padStart(2, '0')}</span><span class="cd-unit">時</span></div>
+              <div class="cd-tile"><span class="cd-num">${String(mins).padStart(2, '0')}</span><span class="cd-unit">分</span></div>
+              <div class="cd-tile"><span class="cd-num">${String(secs).padStart(2, '0')}</span><span class="cd-unit">秒</span></div>
+            </div>
+          `;
+        } else if (!isNaN(ret.getTime()) && now.getTime() <= ret.getTime()) {
+          const tripDay = Math.floor((now.getTime() - dep.getTime()) / 86400000) + 1;
+          heading.textContent = '🎉 旅程進行中！';
+          box.innerHTML = `<div class="countdown-status-banner">正在東京享受應援之旅 · Day ${tripDay} ✨</div>`;
+        } else {
+          heading.textContent = '💖 旅程圓滿結束';
+          box.innerHTML = `<div class="countdown-status-banner">美好的東京巨蛋回憶已收藏！隨時可編輯下次出發日</div>`;
+        }
+      }
+
+      /* ========================
+         Render: Flights
+         ======================== */
+      function renderFlights() {
+        const list = document.getElementById('flightList');
+        if (!state.flights.length) {
+          list.innerHTML = `
+            <div class="empty-state">
+              <p>還沒有航班資料喔！</p>
+              <button type="button" class="btn btn-sky" onclick="window.__app.openFlightModal()">＋ 新增第一張航班卡片</button>
+            </div>
+          `;
+          return;
+        }
+
+        list.innerHTML = state.flights.map(fl => {
+          const headBg = fl.color === 'coral' ? 'bg-coral' : (fl.color === 'yellow' ? 'bg-yellow' : (fl.color === 'green' ? 'bg-green' : 'bg-sky'));
+          return `
+            <article class="flight-card">
+              <div class="flight-card-head ${headBg}">
+                <div class="flight-tag-group">
+                  <span class="flight-dir-badge">${escapeHtml(fl.direction || '航班')}</span>
+                  <span class="flight-date-text">${escapeHtml(fl.date || '')}</span>
+                </div>
+                <div style="display:flex;gap:6px;">
+                  <button type="button" class="btn btn-sm" onclick="window.__app.openFlightModal('${fl.id}')">✏️ 編輯</button>
+                  <button type="button" class="btn btn-icon" onclick="window.__app.deleteFlight('${fl.id}')" aria-label="刪除航班">🗑</button>
+                </div>
+              </div>
+              <div class="flight-body">
+                <div class="flight-route-grid">
+                  <div class="airport-col">
+                    <div class="airport-code">${escapeHtml(fl.fromCode || 'TSA')}</div>
+                    <div class="airport-name">${escapeHtml(fl.fromName || '')} ${fl.fromTerminal ? '· ' + escapeHtml(fl.fromTerminal) : ''}</div>
+                    <span class="airport-time">${escapeHtml(fl.departTime || '--:--')}</span>
+                  </div>
+                  <div class="flight-mid">
+                    <span class="flight-no-pill">${escapeHtml(fl.flightNo || '班次待填')}</span>
+                    <svg class="anim-mini-bob" width="76" height="24" viewBox="0 0 76 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <line x1="4" y1="12" x2="54" y2="12" stroke="#3E3A39" stroke-width="2.6" stroke-dasharray="4 4" stroke-linecap="round" />
+                      <path d="M52 12 L62 12 L56 6 L61 6 L68 12 L72 12 C73.5 12 73.5 14 72 14 L68 14 L61 20 L56 20 L62 14 L52 14 Z"
+                            fill="#F2A497" stroke="#3E3A39" stroke-width="2.2" stroke-linejoin="round" />
+                    </svg>
+                    <small style="font-size:0.75rem;color:var(--ink-soft);">${escapeHtml(fl.airline || '')}</small>
+                  </div>
+                  <div class="airport-col right">
+                    <div class="airport-code">${escapeHtml(fl.toCode || 'HND')}</div>
+                    <div class="airport-name">${escapeHtml(fl.toName || '')} ${fl.toTerminal ? '· ' + escapeHtml(fl.toTerminal) : ''}</div>
+                    <span class="airport-time">${escapeHtml(fl.arriveTime || '--:--')}</span>
+                  </div>
+                </div>
+                <div class="flight-meta">
+                  <div class="flight-meta-item"><span class="meta-label">訂位代號：</span><strong>${escapeHtml(fl.bookingRef || '待填寫')}</strong></div>
+                  ${fl.note ? `<div class="flight-meta-item"><span class="meta-label">備註：</span><span>${escapeHtml(fl.note)}</span></div>` : ''}
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      /* ========================
+         Render: Daily Itinerary
+         ======================== */
+      function renderItinerary(withBounce) {
+        if (!state.days.length) {
+          activeDayId = null;
+        } else if (!state.days.some(d => d.id === activeDayId)) {
+          activeDayId = state.days[0].id;
+        }
+
+        const tabsEl = document.getElementById('dayTabs');
+        tabsEl.innerHTML = state.days.map((day, idx) => {
+          const isActive = day.id === activeDayId;
+          return `
+            <button type="button"
+              class="day-tab ${isActive ? 'active' : ''} ${isActive && withBounce ? 'bounce-tab' : ''}"
+              role="tab"
+              aria-selected="${isActive}"
+              onclick="window.__app.selectDay('${day.id}')">
+              <span class="day-tab-num">Day ${idx + 1}</span>
+              <span class="day-tab-date">${escapeHtml(day.shortDate)} (${escapeHtml(day.weekday)})</span>
+              ${day.badge ? `<span class="day-tab-dot">${escapeHtml(day.badge)}</span>` : ''}
+            </button>
+          `;
+        }).join('') + `
+          <button type="button" class="day-tab day-tab-add" onclick="window.__app.openDayModal()" title="新增一天">
+            <span class="day-tab-num">新增</span>
+            <span class="day-tab-date">＋</span>
+          </button>
+        `;
+
+        const panelEl = document.getElementById('dayPanel');
+        const currentDay = state.days.find(d => d.id === activeDayId);
+        if (!currentDay) {
+          panelEl.innerHTML = `
+            <div class="empty-state">
+              <p>目前沒有任何天數，新增一天開始規劃行程吧！</p>
+              <button type="button" class="btn btn-yellow" onclick="window.__app.openDayModal()">＋ 新增天數</button>
+            </div>
+          `;
+          return;
+        }
+
+        if (withBounce) {
+          panelEl.classList.remove('bounce-panel');
+          void panelEl.offsetWidth;
+          panelEl.classList.add('bounce-panel');
+        }
+
+        const itemsHtml = currentDay.items.length
+          ? `<div class="timeline">` + currentDay.items.map((item, idx) => {
+              const tMeta = TRANSPORT_META[item.transport] || TRANSPORT_META.none;
+              const mapUrl = item.location && !item.location.startsWith('待編輯')
+                ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.location + ' 東京')}`
+                : '';
+              const delayStyle = withBounce ? `style="animation-delay:${Math.min(idx * 55, 280)}ms;"` : '';
+              return `
+                <div class="timeline-item ${withBounce ? 'bounce-card' : ''}" ${delayStyle}>
+                  <span class="timeline-dot" style="background-color:${item.mustGo ? 'var(--coral)' : tMeta.color};"></span>
+                  <div class="timeline-card ${item.mustGo ? 'must-go-card' : ''}">
+                    <div class="tl-top-row">
+                      <div class="tl-badges">
+                        <span class="time-pill">🕒 ${escapeHtml(item.time || '--:--')}</span>
+                        ${item.mustGo ? '<span class="must-go-badge">★ 必去</span>' : ''}
+                        <span class="transport-tag" style="background-color:${tMeta.color};">${tMeta.emoji} ${tMeta.label}</span>
+                      </div>
+                    </div>
+                    <h4 class="tl-title">${escapeHtml(item.title)}</h4>
+                    <div class="tl-detail-row">
+                      ${item.location ? (
+                        mapUrl
+                          ? `<a class="tl-map-link" href="${mapUrl}" target="_blank" rel="noopener noreferrer">📍 ${escapeHtml(item.location)} ↗</a>`
+                          : `<span>📍 ${escapeHtml(item.location)}</span>`
+                      ) : ''}
+                      ${item.transportNote ? `<span>🧭 ${escapeHtml(item.transportNote)}</span>` : ''}
+                    </div>
+                    ${item.note ? `<div class="tl-note">${escapeHtml(item.note)}</div>` : ''}
+                    <div class="tl-actions">
+                      <button type="button" class="btn btn-icon" onclick="window.__app.moveActivity('${currentDay.id}','${item.id}',-1)" aria-label="上移行程" ${idx === 0 ? 'disabled style="opacity:0.45;"' : ''}>↑</button>
+                      <button type="button" class="btn btn-icon" onclick="window.__app.moveActivity('${currentDay.id}','${item.id}',1)" aria-label="下移行程" ${idx === currentDay.items.length - 1 ? 'disabled style="opacity:0.45;"' : ''}>↓</button>
+                      <button type="button" class="btn btn-sm" onclick="window.__app.openActivityModal('${currentDay.id}','${item.id}')">✏️ 編輯</button>
+                      <button type="button" class="btn btn-icon" onclick="window.__app.deleteActivity('${currentDay.id}','${item.id}')" aria-label="刪除行程">🗑</button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('') + `</div>`
+          : `
+            <div class="empty-state">
+              <p>這天還是空白的，點下方按鈕填入行程吧！</p>
+              <button type="button" class="btn btn-coral" onclick="window.__app.openActivityModal('${currentDay.id}')">＋ 新增第一個行程</button>
+            </div>
+          `;
+
+        panelEl.innerHTML = `
+          <div class="day-banner">
+            <div>
+              <h3 class="day-banner-title">${escapeHtml(currentDay.title)}</h3>
+              ${currentDay.subtitle ? `<p class="day-banner-sub">${escapeHtml(currentDay.subtitle)}</p>` : ''}
+            </div>
+            <div class="day-banner-actions">
+              <button type="button" class="btn btn-sm" onclick="window.__app.openDayModal('${currentDay.id}')">✏️ 編輯日</button>
+              ${state.days.length > 1 ? `<button type="button" class="btn btn-icon" onclick="window.__app.deleteDay('${currentDay.id}')" aria-label="刪除此天">🗑</button>` : ''}
+            </div>
+          </div>
+          ${itemsHtml}
+        `;
+      }
+
+      /* ========================
+         Render: Hotels
+         ======================== */
+      function renderHotels() {
+        const list = document.getElementById('hotelList');
+        if (!state.hotels.length) {
+          list.innerHTML = `
+            <div class="empty-state">
+              <p>還沒填入住宿飯店喔！</p>
+              <button type="button" class="btn btn-green" onclick="window.__app.openHotelModal()">＋ 新增住宿資訊</button>
+            </div>
+          `;
+          return;
+        }
+
+        list.innerHTML = state.hotels.map(ht => {
+          const hasRealAddr = ht.address && !ht.address.startsWith('點「編輯」');
+          const mapUrl = hasRealAddr ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ht.address)}` : '';
+          return `
+            <article class="hotel-card">
+              <div class="hotel-head">
+                <h3 class="hotel-name">🏨 ${escapeHtml(ht.name)}</h3>
+                <div style="display:flex;gap:6px;flex-shrink:0;">
+                  <button type="button" class="btn btn-sm" onclick="window.__app.openHotelModal('${ht.id}')">✏️ 編輯</button>
+                  <button type="button" class="btn btn-icon" onclick="window.__app.deleteHotel('${ht.id}')" aria-label="刪除住宿">🗑</button>
+                </div>
+              </div>
+              <div class="hotel-body">
+                <div class="hotel-dates-grid">
+                  <div class="hotel-date-box">
+                    <small>入住 Check-in</small>
+                    <strong>${escapeHtml(ht.checkIn || '待填寫')}</strong>
+                  </div>
+                  <div class="hotel-date-box">
+                    <small>退房 Check-out ${ht.nights ? '· ' + escapeHtml(ht.nights) : ''}</small>
+                    <strong>${escapeHtml(ht.checkOut || '待填寫')}</strong>
+                  </div>
+                </div>
+                ${ht.station ? `<div class="hotel-info-row"><span>🚉 <strong>最近車站：</strong>${escapeHtml(ht.station)}</span></div>` : ''}
+                ${ht.address ? `<div class="hotel-info-row"><span>📍 <strong>地址：</strong>${
+                  mapUrl ? `<a class="tl-map-link" href="${mapUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(ht.address)} ↗</a>` : escapeHtml(ht.address)
+                }</span></div>` : ''}
+                ${ht.bookingRef ? `<div class="hotel-info-row"><span>🔖 <strong>訂房代號：</strong>${escapeHtml(ht.bookingRef)}</span></div>` : ''}
+                ${ht.note ? `<div class="tl-note">${escapeHtml(ht.note)}</div>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      /* ========================
+         Render: Checklists
+         ======================== */
+      function renderProgressBar(containerId, items, colorVar) {
+        const total = items.length;
+        const done = items.filter(i => i.done).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+        document.getElementById(containerId).innerHTML = `
+          <div class="progress-text">
+            <span>完成進度：<strong>${done} / ${total}</strong> 項</span>
+            <span>${pct}%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill ${pct === 0 ? 'zero' : ''}" style="width:${pct}%;background-color:${colorVar};"></div>
+          </div>
+        `;
+      }
+
+      function renderCheckSvg(done) {
+        if (!done) return '';
+        return `<svg width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M3.5 9.5 L7.2 13.2 L14.8 4.8" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>`;
+      }
+
+      function renderTodos() {
+        renderProgressBar('todoProgress', state.todos, 'var(--coral)');
+        const list = document.getElementById('todoList');
+        if (!state.todos.length) {
+          list.innerHTML = `<li class="empty-state"><p style="margin:0;">目前沒有待辦項目，上方可隨時新增 ✨</p></li>`;
+          return;
+        }
+        list.innerHTML = state.todos.map(item => `
+          <li class="check-item ${item.done ? 'done' : ''}">
+            <button type="button" class="check-box-btn" onclick="window.__app.toggleCheck('todos','${item.id}')" aria-label="切換完成狀態">
+              ${renderCheckSvg(item.done)}
+            </button>
+            <div class="check-content">
+              <span class="check-text">${escapeHtml(item.text)}</span>
+            </div>
+            <div class="check-item-actions">
+              <button type="button" class="btn btn-icon" onclick="window.__app.openCheckEditModal('todos','${item.id}')" aria-label="編輯項目">✏️</button>
+              <button type="button" class="btn btn-icon" onclick="window.__app.deleteCheck('todos','${item.id}')" aria-label="刪除項目">✕</button>
+            </div>
+          </li>
+        `).join('');
+      }
+
+      function renderPretrip() {
+        renderProgressBar('pretripProgress', state.pretrip, 'var(--sky)');
+        const stages = ['全部', '1個月前', '1週前', '前1天', '出發當天'];
+        document.getElementById('pretripFilters').innerHTML = stages.map(st => `
+          <button type="button" class="filter-pill ${pretripFilter === st ? 'active' : ''}"
+            onclick="window.__app.setPretripFilter('${st}')">${st}</button>
+        `).join('');
+
+        const filtered = pretripFilter === '全部'
+          ? state.pretrip
+          : state.pretrip.filter(i => i.stage === pretripFilter);
+
+        const list = document.getElementById('pretripList');
+        if (!filtered.length) {
+          list.innerHTML = `<li class="empty-state"><p style="margin:0;">這個階段沒有項目喔！</p></li>`;
+          return;
+        }
+        list.innerHTML = filtered.map(item => {
+          const tagBg = STAGE_COLORS[item.stage] || '#FFFCF6';
+          return `
+            <li class="check-item ${item.done ? 'done' : ''}">
+              <button type="button" class="check-box-btn" onclick="window.__app.toggleCheck('pretrip','${item.id}')" aria-label="切換完成狀態">
+                ${renderCheckSvg(item.done)}
+              </button>
+              <div class="check-content">
+                <span class="check-text">${escapeHtml(item.text)}</span>
+                <span class="check-tag" style="background-color:${tagBg};">${escapeHtml(item.stage || '出發前')}</span>
+              </div>
+              <div class="check-item-actions">
+                <button type="button" class="btn btn-icon" onclick="window.__app.openCheckEditModal('pretrip','${item.id}')" aria-label="編輯項目">✏️</button>
+                <button type="button" class="btn btn-icon" onclick="window.__app.deleteCheck('pretrip','${item.id}')" aria-label="刪除項目">✕</button>
+              </div>
+            </li>
+          `;
+        }).join('');
+      }
+
+      function renderPacking() {
+        renderProgressBar('packingProgress', state.packing, 'var(--yellow)');
+        const cats = ['全部', '演唱會應援', '證件錢包', '衣物穿搭', '3C與日用', '其他'];
+        document.getElementById('packingFilters').innerHTML = cats.map(c => `
+          <button type="button" class="filter-pill ${packingFilter === c ? 'active' : ''}"
+            onclick="window.__app.setPackingFilter('${c}')">${c}</button>
+        `).join('');
+
+        const filtered = packingFilter === '全部'
+          ? state.packing
+          : state.packing.filter(i => i.category === packingFilter);
+
+        const list = document.getElementById('packingList');
+        if (!filtered.length) {
+          list.innerHTML = `<li class="empty-state"><p style="margin:0;">這個分類還沒有行李項目！</p></li>`;
+          return;
+        }
+        list.innerHTML = filtered.map(item => {
+          const tagBg = PACKING_CAT_COLORS[item.category] || '#FFFCF6';
+          return `
+            <li class="check-item ${item.done ? 'done' : ''}">
+              <button type="button" class="check-box-btn" onclick="window.__app.toggleCheck('packing','${item.id}')" aria-label="切換完成狀態">
+                ${renderCheckSvg(item.done)}
+              </button>
+              <div class="check-content">
+                <span class="check-text">${escapeHtml(item.text)}</span>
+                <span class="check-tag" style="background-color:${tagBg};">${escapeHtml(item.category || '其他')}</span>
+              </div>
+              <div class="check-item-actions">
+                <button type="button" class="btn btn-icon" onclick="window.__app.openCheckEditModal('packing','${item.id}')" aria-label="編輯項目">✏️</button>
+                <button type="button" class="btn btn-icon" onclick="window.__app.deleteCheck('packing','${item.id}')" aria-label="刪除項目">✕</button>
+              </div>
+            </li>
+          `;
+        }).join('');
+      }
+
+      function renderAll() {
+        renderHero();
+        renderFlights();
+        renderItinerary(false);
+        renderHotels();
+        renderTodos();
+        renderPretrip();
+        renderPacking();
+      }
+
+      /* ========================
+         Modal Helpers
+         ======================== */
+      const modalBackdrop = document.getElementById('modalBackdrop');
+      const modalTitleEl = document.getElementById('modalTitle');
+      const modalBodyEl = document.getElementById('modalBody');
+
+      function openModal(title, html) {
+        modalTitleEl.textContent = title;
+        modalBodyEl.innerHTML = html;
+        modalBackdrop.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modalBackdrop.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+      modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === modalBackdrop) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalBackdrop.classList.contains('open')) closeModal();
+      });
+
+      /* ========================
+         Modals: Trip Info
+         ======================== */
+      document.getElementById('editTripBtn').addEventListener('click', () => {
+        const t = state.trip;
+        openModal('✏️ 編輯旅程標題與出發日', `
+          <form id="tripForm" class="form-grid">
+            <div>
+              <label class="field-label" for="fTripTitle">網站主標題</label>
+              <input id="fTripTitle" class="text-input" value="${escapeHtml(t.title)}" required />
+            </div>
+            <div>
+              <label class="field-label" for="fTripSubtitle">副標題</label>
+              <input id="fTripSubtitle" class="text-input" value="${escapeHtml(t.subtitle)}" />
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="fTripTag">主題標籤</label>
+                <input id="fTripTag" class="text-input" value="${escapeHtml(t.tag)}" />
+              </div>
+              <div>
+                <label class="field-label" for="fTripBrand">頂端小標籤</label>
+                <input id="fTripBrand" class="text-input" value="${escapeHtml(t.brand)}" />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="fTripDateRange">日期區間文字</label>
+              <input id="fTripDateRange" class="text-input" value="${escapeHtml(t.dateRange)}" />
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="fDepDate">出發時間（倒數用）</label>
+                <input id="fDepDate" type="datetime-local" class="text-input" value="${escapeHtml(t.departureDate)}" required />
+              </div>
+              <div>
+                <label class="field-label" for="fRetDate">回程時間</label>
+                <input id="fRetDate" type="datetime-local" class="text-input" value="${escapeHtml(t.returnDate)}" />
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-yellow">儲存設定</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('tripForm').onsubmit = (e) => {
+          e.preventDefault();
+          state.trip.title = document.getElementById('fTripTitle').value.trim();
+          state.trip.subtitle = document.getElementById('fTripSubtitle').value.trim();
+          state.trip.tag = document.getElementById('fTripTag').value.trim();
+          state.trip.brand = document.getElementById('fTripBrand').value.trim();
+          state.trip.dateRange = document.getElementById('fTripDateRange').value.trim();
+          state.trip.departureDate = document.getElementById('fDepDate').value;
+          state.trip.returnDate = document.getElementById('fRetDate').value;
+          saveData('已更新旅程資訊 ✨');
+          renderHero();
+          closeModal();
+        };
+      });
+
+      /* ========================
+         Modals: Flight
+         ======================== */
+      function openFlightModal(flightId) {
+        const existing = flightId ? state.flights.find(f => f.id === flightId) : null;
+        const fl = existing || {
+          direction: '加開航班',
+          color: 'sky',
+          date: '3/5 (五)',
+          airline: '',
+          flightNo: '',
+          fromCode: 'TSA',
+          fromName: '台北松山機場',
+          fromTerminal: '',
+          departTime: '09:00',
+          toCode: 'HND',
+          toName: '東京羽田機場',
+          toTerminal: '',
+          arriveTime: '13:00',
+          bookingRef: '',
+          note: ''
+        };
+
+        openModal(existing ? '✈️ 編輯航班卡片' : '✈️ 新增航班卡片', `
+          <form id="flightForm" class="form-grid">
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flDir">去程／回程標籤</label>
+                <input id="flDir" class="text-input" value="${escapeHtml(fl.direction)}" required />
+              </div>
+              <div>
+                <label class="field-label" for="flColor">卡片標題顏色</label>
+                <select id="flColor" class="select-input">
+                  <option value="sky" ${fl.color === 'sky' ? 'selected' : ''}>水色</option>
+                  <option value="coral" ${fl.color === 'coral' ? 'selected' : ''}>珊瑚粉</option>
+                  <option value="yellow" ${fl.color === 'yellow' ? 'selected' : ''}>山吹黃</option>
+                  <option value="green" ${fl.color === 'green' ? 'selected' : ''}>若竹綠</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flDate">日期</label>
+                <input id="flDate" class="text-input" value="${escapeHtml(fl.date)}" placeholder="3/5 (五)" required />
+              </div>
+              <div>
+                <label class="field-label" for="flNo">班次編號</label>
+                <input id="flNo" class="text-input" value="${escapeHtml(fl.flightNo)}" placeholder="例如 JL096 / NH852" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flAirline">航空公司</label>
+                <input id="flAirline" class="text-input" value="${escapeHtml(fl.airline)}" placeholder="例如 日本航空 / 長榮" />
+              </div>
+              <div>
+                <label class="field-label" for="flRef">訂位代號</label>
+                <input id="flRef" class="text-input" value="${escapeHtml(fl.bookingRef)}" placeholder="6碼代號" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flFromCode">出發代碼</label>
+                <input id="flFromCode" class="text-input" value="${escapeHtml(fl.fromCode)}" placeholder="TSA" />
+              </div>
+              <div>
+                <label class="field-label" for="flToCode">抵達代碼</label>
+                <input id="flToCode" class="text-input" value="${escapeHtml(fl.toCode)}" placeholder="HND" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flFromName">出發機場名稱</label>
+                <input id="flFromName" class="text-input" value="${escapeHtml(fl.fromName)}" />
+              </div>
+              <div>
+                <label class="field-label" for="flToName">抵達機場名稱</label>
+                <input id="flToName" class="text-input" value="${escapeHtml(fl.toName)}" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flFromT">出發航廈</label>
+                <input id="flFromT" class="text-input" value="${escapeHtml(fl.fromTerminal)}" placeholder="第 1 航廈" />
+              </div>
+              <div>
+                <label class="field-label" for="flToT">抵達航廈</label>
+                <input id="flToT" class="text-input" value="${escapeHtml(fl.toTerminal)}" placeholder="第 3 航廈" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="flDep">起飛時間</label>
+                <input id="flDep" class="text-input" value="${escapeHtml(fl.departTime)}" placeholder="09:00" />
+              </div>
+              <div>
+                <label class="field-label" for="flArr">抵達時間</label>
+                <input id="flArr" class="text-input" value="${escapeHtml(fl.arriveTime)}" placeholder="13:00" />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="flNote">備註（座位、行李額度等）</label>
+              <textarea id="flNote" class="textarea-input">${escapeHtml(fl.note)}</textarea>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-sky">儲存航班</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('flightForm').onsubmit = (e) => {
+          e.preventDefault();
+          const updated = {
+            id: existing ? existing.id : uid(),
+            direction: document.getElementById('flDir').value.trim(),
+            color: document.getElementById('flColor').value,
+            date: document.getElementById('flDate').value.trim(),
+            airline: document.getElementById('flAirline').value.trim(),
+            flightNo: document.getElementById('flNo').value.trim(),
+            fromCode: document.getElementById('flFromCode').value.trim().toUpperCase(),
+            fromName: document.getElementById('flFromName').value.trim(),
+            fromTerminal: document.getElementById('flFromT').value.trim(),
+            departTime: document.getElementById('flDep').value.trim(),
+            toCode: document.getElementById('flToCode').value.trim().toUpperCase(),
+            toName: document.getElementById('flToName').value.trim(),
+            toTerminal: document.getElementById('flToT').value.trim(),
+            arriveTime: document.getElementById('flArr').value.trim(),
+            bookingRef: document.getElementById('flRef').value.trim(),
+            note: document.getElementById('flNote').value.trim()
+          };
+          if (existing) {
+            const idx = state.flights.findIndex(f => f.id === existing.id);
+            state.flights[idx] = updated;
+          } else {
+            state.flights.push(updated);
+          }
+          saveData('航班資料已儲存 ✈️');
+          renderFlights();
+          closeModal();
+        };
+      }
+
+      document.getElementById('addFlightBtn').addEventListener('click', () => openFlightModal());
+
+      /* ========================
+         Modals: Day & Activity
+         ======================== */
+      function openDayModal(dayId) {
+        const existing = dayId ? state.days.find(d => d.id === dayId) : null;
+        const d = existing || {
+          shortDate: '3/10',
+          weekday: '三',
+          badge: '',
+          title: `Day ${state.days.length + 1} · 東京自由行`,
+          subtitle: ''
+        };
+        openModal(existing ? '🗓️ 編輯日期資訊' : '🗓️ 新增一天行程', `
+          <form id="dayForm" class="form-grid">
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="dShort">日期</label>
+                <input id="dShort" class="text-input" value="${escapeHtml(d.shortDate)}" placeholder="3/6" required />
+              </div>
+              <div>
+                <label class="field-label" for="dWeek">星期</label>
+                <input id="dWeek" class="text-input" value="${escapeHtml(d.weekday)}" placeholder="六" required />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="dBadge">標籤小徽章（選填，如 ★巨蛋D1）</label>
+              <input id="dBadge" class="text-input" value="${escapeHtml(d.badge || '')}" placeholder="最多約 5 字" />
+            </div>
+            <div>
+              <label class="field-label" for="dTitle">當日主標題</label>
+              <input id="dTitle" class="text-input" value="${escapeHtml(d.title)}" required />
+            </div>
+            <div>
+              <label class="field-label" for="dSub">當日簡介（選填）</label>
+              <input id="dSub" class="text-input" value="${escapeHtml(d.subtitle || '')}" />
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-yellow">儲存日期</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('dayForm').onsubmit = (e) => {
+          e.preventDefault();
+          if (existing) {
+            existing.shortDate = document.getElementById('dShort').value.trim();
+            existing.weekday = document.getElementById('dWeek').value.trim();
+            existing.badge = document.getElementById('dBadge').value.trim();
+            existing.title = document.getElementById('dTitle').value.trim();
+            existing.subtitle = document.getElementById('dSub').value.trim();
+          } else {
+            const newDay = {
+              id: uid(),
+              shortDate: document.getElementById('dShort').value.trim(),
+              weekday: document.getElementById('dWeek').value.trim(),
+              badge: document.getElementById('dBadge').value.trim(),
+              title: document.getElementById('dTitle').value.trim(),
+              subtitle: document.getElementById('dSub').value.trim(),
+              items: []
+            };
+            state.days.push(newDay);
+            activeDayId = newDay.id;
+          }
+          saveData('日期已儲存 🗓️');
+          renderItinerary(true);
+          closeModal();
+        };
+      }
+
+      function openActivityModal(dayId, actId) {
+        const day = state.days.find(d => d.id === (dayId || activeDayId));
+        if (!day) {
+          openDayModal();
+          return;
+        }
+        const existing = actId ? day.items.find(a => a.id === actId) : null;
+        const act = existing || {
+          time: '12:00',
+          title: '',
+          location: '',
+          transport: 'train',
+          transportNote: '',
+          mustGo: false,
+          note: ''
+        };
+        openModal(existing ? '✏️ 編輯行程項目' : `＋ 新增行程（${day.shortDate}）`, `
+          <form id="actForm" class="form-grid">
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="aTime">時間</label>
+                <input id="aTime" class="text-input" value="${escapeHtml(act.time)}" placeholder="14:30" required />
+              </div>
+              <div>
+                <label class="field-label" for="aTransport">交通方式標籤</label>
+                <select id="aTransport" class="select-input">
+                  ${Object.keys(TRANSPORT_META).map(k =>
+                    `<option value="${k}" ${act.transport === k ? 'selected' : ''}>${TRANSPORT_META[k].emoji} ${TRANSPORT_META[k].label}</option>`
+                  ).join('')}
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="aTitle">行程名稱</label>
+              <input id="aTitle" class="text-input" value="${escapeHtml(act.title)}" placeholder="例如：東京巨蛋看 aespa 演唱會" required />
+            </div>
+            <div>
+              <label class="field-label" for="aLoc">地點（填寫後自動產生 Google 地圖連結）</label>
+              <input id="aLoc" class="text-input" value="${escapeHtml(act.location || '')}" placeholder="例如：東京巨蛋 / 澀谷 / 表參道" />
+            </div>
+            <div>
+              <label class="field-label" for="aTransNote">交通補充說明（選填）</label>
+              <input id="aTransNote" class="text-input" value="${escapeHtml(act.transportNote || '')}" placeholder="例如：JR總武線 水道橋站東口 步行3分" />
+            </div>
+            <label class="checkbox-field">
+              <input type="checkbox" id="aMustGo" ${act.mustGo ? 'checked' : ''} />
+              <span><strong>★ 標記為「必去」重點行程</strong></span>
+            </label>
+            <div>
+              <label class="field-label" for="aNote">備註（門票資訊、預約編號、必吃清單等）</label>
+              <textarea id="aNote" class="textarea-input">${escapeHtml(act.note || '')}</textarea>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-coral">儲存行程</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('actForm').onsubmit = (e) => {
+          e.preventDefault();
+          const updated = {
+            id: existing ? existing.id : uid(),
+            time: document.getElementById('aTime').value.trim(),
+            title: document.getElementById('aTitle').value.trim(),
+            location: document.getElementById('aLoc').value.trim(),
+            transport: document.getElementById('aTransport').value,
+            transportNote: document.getElementById('aTransNote').value.trim(),
+            mustGo: document.getElementById('aMustGo').checked,
+            note: document.getElementById('aNote').value.trim()
+          };
+          if (existing) {
+            const idx = day.items.findIndex(a => a.id === existing.id);
+            day.items[idx] = updated;
+          } else {
+            day.items.push(updated);
+            day.items.sort((a, b) => (a.time || '').localeCompare(b.time || ''));
+          }
+          saveData('行程已更新 ✨');
+          renderItinerary(false);
+          closeModal();
+        };
+      }
+
+      document.getElementById('addActivityBtn').addEventListener('click', () => openActivityModal(activeDayId));
+
+      /* ========================
+         Modals: Hotel
+         ======================== */
+      function openHotelModal(hotelId) {
+        const existing = hotelId ? state.hotels.find(h => h.id === hotelId) : null;
+        const ht = existing || {
+          name: '',
+          checkIn: '3/5 (五) 15:00',
+          checkOut: '3/9 (二) 11:00',
+          nights: '4 晚',
+          station: '',
+          address: '',
+          bookingRef: '',
+          note: ''
+        };
+        openModal(existing ? '🏨 編輯住宿資訊' : '🏨 新增住宿資訊', `
+          <form id="hotelForm" class="form-grid">
+            <div>
+              <label class="field-label" for="hName">飯店名稱</label>
+              <input id="hName" class="text-input" value="${escapeHtml(ht.name)}" placeholder="例如：東京巨蛋飯店" required />
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="hIn">入住日期與時間</label>
+                <input id="hIn" class="text-input" value="${escapeHtml(ht.checkIn)}" placeholder="3/5 15:00" />
+              </div>
+              <div>
+                <label class="field-label" for="hOut">退房日期與時間</label>
+                <input id="hOut" class="text-input" value="${escapeHtml(ht.checkOut)}" placeholder="3/9 11:00" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="hNights">住宿晚數</label>
+                <input id="hNights" class="text-input" value="${escapeHtml(ht.nights || '')}" placeholder="4 晚" />
+              </div>
+              <div>
+                <label class="field-label" for="hRef">訂房代號</label>
+                <input id="hRef" class="text-input" value="${escapeHtml(ht.bookingRef || '')}" />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="hStation">最近車站</label>
+              <input id="hStation" class="text-input" value="${escapeHtml(ht.station || '')}" placeholder="例如：JR水道橋站 步行 3 分" />
+            </div>
+            <div>
+              <label class="field-label" for="hAddr">地址（自動連結 Google 地圖）</label>
+              <input id="hAddr" class="text-input" value="${escapeHtml(ht.address || '')}" />
+            </div>
+            <div>
+              <label class="field-label" for="hNote">備註（早餐、寄放行李、費用等）</label>
+              <textarea id="hNote" class="textarea-input">${escapeHtml(ht.note || '')}</textarea>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-green">儲存住宿</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('hotelForm').onsubmit = (e) => {
+          e.preventDefault();
+          const updated = {
+            id: existing ? existing.id : uid(),
+            name: document.getElementById('hName').value.trim(),
+            checkIn: document.getElementById('hIn').value.trim(),
+            checkOut: document.getElementById('hOut').value.trim(),
+            nights: document.getElementById('hNights').value.trim(),
+            station: document.getElementById('hStation').value.trim(),
+            address: document.getElementById('hAddr').value.trim(),
+            bookingRef: document.getElementById('hRef').value.trim(),
+            note: document.getElementById('hNote').value.trim()
+          };
+          if (existing) {
+            const idx = state.hotels.findIndex(h => h.id === existing.id);
+            state.hotels[idx] = updated;
+          } else {
+            state.hotels.push(updated);
+          }
+          saveData('住宿資訊已儲存 🏨');
+          renderHotels();
+          closeModal();
+        };
+      }
+
+      document.getElementById('addHotelBtn').addEventListener('click', () => openHotelModal());
+
+      /* ========================
+         Checklist Add / Edit / Delete
+         ======================== */
+      document.getElementById('todoAddForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = document.getElementById('todoInput');
+        const text = inp.value.trim();
+        if (!text) return;
+        state.todos.push({ id: uid(), text, done: false });
+        inp.value = '';
+        saveData('已新增待辦事項');
+        renderTodos();
+      });
+
+      document.getElementById('pretripAddForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = document.getElementById('pretripInput');
+        const stage = document.getElementById('pretripStageSelect').value;
+        const text = inp.value.trim();
+        if (!text) return;
+        state.pretrip.push({ id: uid(), text, stage, done: false });
+        inp.value = '';
+        saveData('已新增出發前項目');
+        renderPretrip();
+      });
+
+      document.getElementById('packingAddForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = document.getElementById('packingInput');
+        const category = document.getElementById('packingCatSelect').value;
+        const text = inp.value.trim();
+        if (!text) return;
+        state.packing.push({ id: uid(), text, category, done: false });
+        inp.value = '';
+        saveData('已新增行李項目');
+        renderPacking();
+      });
+
+      function openCheckEditModal(listKey, itemId) {
+        const item = state[listKey].find(i => i.id === itemId);
+        if (!item) return;
+
+        let extraField = '';
+        if (listKey === 'pretrip') {
+          extraField = `
+            <div>
+              <label class="field-label" for="chkExtra">時間階段</label>
+              <select id="chkExtra" class="select-input">
+                ${['1個月前', '1週前', '前1天', '出發當天'].map(st =>
+                  `<option value="${st}" ${item.stage === st ? 'selected' : ''}>${st}</option>`
+                ).join('')}
+              </select>
+            </div>
+          `;
+        } else if (listKey === 'packing') {
+          extraField = `
+            <div>
+              <label class="field-label" for="chkExtra">行李分類</label>
+              <select id="chkExtra" class="select-input">
+                ${['演唱會應援', '證件錢包', '衣物穿搭', '3C與日用', '其他'].map(cat =>
+                  `<option value="${cat}" ${item.category === cat ? 'selected' : ''}>${cat}</option>`
+                ).join('')}
+              </select>
+            </div>
+          `;
+        }
+
+        openModal('✏️ 編輯清單項目', `
+          <form id="checkEditForm" class="form-grid">
+            <div>
+              <label class="field-label" for="chkText">項目內容</label>
+              <input id="chkText" class="text-input" value="${escapeHtml(item.text)}" required />
+            </div>
+            ${extraField}
+            <div class="modal-footer">
+              <button type="button" class="btn" id="cancelModalBtn">取消</button>
+              <button type="submit" class="btn btn-yellow">儲存修改</button>
+            </div>
+          </form>
+        `);
+        document.getElementById('cancelModalBtn').onclick = closeModal;
+        document.getElementById('checkEditForm').onsubmit = (e) => {
+          e.preventDefault();
+          item.text = document.getElementById('chkText').value.trim();
+          const extra = document.getElementById('chkExtra');
+          if (extra) {
+            if (listKey === 'pretrip') item.stage = extra.value;
+            if (listKey === 'packing') item.category = extra.value;
+          }
+          saveData('項目已更新');
+          if (listKey === 'todos') renderTodos();
+          if (listKey === 'pretrip') renderPretrip();
+          if (listKey === 'packing') renderPacking();
+          closeModal();
+        };
+      }
+
+      /* ========================
+         Backup / Import / Reset Modal
+         ======================== */
+      document.getElementById('backupBtn').addEventListener('click', () => {
+        openModal('💾 行程資料備份與同步', `
+          <div class="form-grid">
+            <p style="margin:0;font-size:0.88rem;color:var(--ink-soft);">
+              所有編輯都自動存在目前裝置的瀏覽器內。如果想把行程轉移到手機或電腦，可以匯出 JSON 檔案，或在另一台裝置貼上匯入！
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sky" id="exportFileBtn">⬇️ 下載 JSON 備份檔</button>
+              <button type="button" class="btn btn-yellow" id="copyJsonBtn">📋 複製備份文字</button>
+            </div>
+            <hr style="border:none;border-top:2px dashed var(--ink);margin:4px 0;" />
+            <div>
+              <label class="field-label" for="importFileInput">從 JSON 檔案匯入</label>
+              <input type="file" id="importFileInput" accept=".json,application/json" class="text-input" style="padding-top:9px;" />
+            </div>
+            <div>
+              <label class="field-label" for="importTextArea">或直接貼上備份 JSON 文字</label>
+              <textarea id="importTextArea" class="textarea-input" placeholder='貼上 {"trip": ...} 內容後按下方匯入'></textarea>
+              <button type="button" class="btn btn-green" id="importTextBtn" style="margin-top:8px;">⬆️ 匯入貼上的資料</button>
+            </div>
+            <hr style="border:none;border-top:2px dashed var(--ink);margin:4px 0;" />
+            <div>
+              <button type="button" class="btn btn-coral" id="resetDataBtn">🔄 恢復預設初始範本</button>
+            </div>
+          </div>
+        `);
+
+        document.getElementById('exportFileBtn').onclick = () => {
+          const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'tokyo-aespa-trip-backup.json';
+          a.click();
+          URL.revokeObjectURL(url);
+          showToast('已下載備份檔案 💾');
+        };
+
+        document.getElementById('copyJsonBtn').onclick = async () => {
+          const txt = JSON.stringify(state);
+          try {
+            await navigator.clipboard.writeText(txt);
+            showToast('已複製備份文字 📋');
+          } catch (e) {
+            document.getElementById('importTextArea').value = txt;
+            document.getElementById('importTextArea').select();
+            showToast('已將備份文字填入下方欄位，請手動複製');
+          }
+        };
+
+        function applyImportedJson(rawText) {
+          try {
+            const parsed = JSON.parse(rawText);
+            if (!parsed || !parsed.trip || !Array.isArray(parsed.days)) {
+              showToast('格式不正確，請確認是本網站匯出的備份檔');
+              return;
+            }
+            state = parsed;
+            activeDayId = state.days[0] ? state.days[0].id : null;
+            saveData('行程資料已匯入成功 🎉');
+            renderAll();
+            closeModal();
+          } catch (err) {
+            showToast('JSON 解析失敗，請檢查內容是否完整');
+          }
+        }
+
+        document.getElementById('importFileInput').onchange = (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => applyImportedJson(reader.result);
+          reader.readAsText(file);
+        };
+
+        document.getElementById('importTextBtn').onclick = () => {
+          const val = document.getElementById('importTextArea').value.trim();
+          if (!val) { showToast('請先貼上備份內容'); return; }
+          applyImportedJson(val);
+        };
+
+        document.getElementById('resetDataBtn').onclick = () => {
+          if (confirm('確定要清除所有手動編輯，恢復成最初的 3/5–3/9 東京巨蛋預設範本嗎？')) {
+            state = getDefaultData();
+            activeDayId = state.days[0].id;
+            saveData('已恢復預設範本');
+            renderAll();
+            closeModal();
+          }
+        };
+      });
+
+      /* ========================
+         Active Nav Highlight on Scroll
+         ======================== */
+      const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+      const sectionIds = ['home', 'flights', 'itinerary', 'hotel', 'todo', 'pretrip', 'packing'];
+
+      function updateActiveNav() {
+        const scrollPos = window.scrollY + 140;
+        let current = 'home';
+        for (const id of sectionIds) {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollPos) {
+            current = id;
+          }
+        }
+        navLinks.forEach(link => {
+          const isMatch = link.getAttribute('href') === '#' + current;
+          link.classList.toggle('active', isMatch);
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+      /* ========================
+         Public Action Bridge for Inline Handlers
+         ======================== */
+      window.__app = {
+        openFlightModal,
+        deleteFlight(id) {
+          if (!confirm('確定要刪除這張航班卡片嗎？')) return;
+          state.flights = state.flights.filter(f => f.id !== id);
+          saveData('已刪除航班卡片');
+          renderFlights();
+        },
+        selectDay(id) {
+          activeDayId = id;
+          renderItinerary(true);
+        },
+        openDayModal,
+        deleteDay(id) {
+          if (state.days.length <= 1) return;
+          if (!confirm('確定要刪除這一天的所有行程嗎？')) return;
+          state.days = state.days.filter(d => d.id !== id);
+          activeDayId = state.days[0] ? state.days[0].id : null;
+          saveData('已刪除該日行程');
+          renderItinerary(true);
+        },
+        openActivityModal,
+        deleteActivity(dayId, actId) {
+          const day = state.days.find(d => d.id === dayId);
+          if (!day) return;
+          if (!confirm('確定要刪除這筆行程嗎？')) return;
+          day.items = day.items.filter(a => a.id !== actId);
+          saveData('已刪除行程');
+          renderItinerary(false);
+        },
+        moveActivity(dayId, actId, delta) {
+          const day = state.days.find(d => d.id === dayId);
+          if (!day) return;
+          const idx = day.items.findIndex(a => a.id === actId);
+          const next = idx + delta;
+          if (idx < 0 || next < 0 || next >= day.items.length) return;
+          const tmp = day.items[idx];
+          day.items[idx] = day.items[next];
+          day.items[next] = tmp;
+          saveData('已調整行程順序');
+          renderItinerary(false);
+        },
+        openHotelModal,
+        deleteHotel(id) {
+          if (!confirm('確定要刪除這筆住宿資訊嗎？')) return;
+          state.hotels = state.hotels.filter(h => h.id !== id);
+          saveData('已刪除住宿資訊');
+          renderHotels();
+        },
+        toggleCheck(listKey, id) {
+          const item = state[listKey].find(i => i.id === id);
+          if (!item) return;
+          item.done = !item.done;
+          saveData();
+          if (listKey === 'todos') renderTodos();
+          if (listKey === 'pretrip') renderPretrip();
+          if (listKey === 'packing') renderPacking();
+        },
+        deleteCheck(listKey, id) {
+          state[listKey] = state[listKey].filter(i => i.id !== id);
+          saveData('已刪除項目');
+          if (listKey === 'todos') renderTodos();
+          if (listKey === 'pretrip') renderPretrip();
+          if (listKey === 'packing') renderPacking();
+        },
+        openCheckEditModal,
+        setPretripFilter(stage) {
+          pretripFilter = stage;
+          renderPretrip();
+        },
+        setPackingFilter(cat) {
+          packingFilter = cat;
+          renderPacking();
+        }
+      };
+
+      /* ========================
+         Initialize
+         ======================== */
+      initMotionPreference();
+      renderAll();
+      updateActiveNav();
+      setInterval(renderCountdown, 1000);
+    })();
+  </script>
+</body>
+</html>
